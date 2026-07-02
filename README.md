@@ -1,4 +1,4 @@
-### Customer Insights Analyzer
+# Customer Insights Analyzer
 
 
 ## Objective
@@ -22,7 +22,7 @@ Analyze customer data using Python and pandas.
 · Identified top customers and key patterns in data
 · Answered business-style questions about customers
 
-# Key Insights
+### Key Insights
 · Top spending customers identified
 · Revenue compared across countries
 · Differences between new and returning customers analysed
