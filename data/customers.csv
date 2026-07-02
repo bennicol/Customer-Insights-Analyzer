@@ -1,0 +1,21 @@
+Customer_ID,Name,Age,Gender,Country,Customer_Type,Orders,Total_Spent,Favorite_Category,Join_Date
+1001,Alice Johnson,28,Female,Switzerland,Returning,12,2450.75,Electronics,2022-03-15
+1002,Bob Smith,34,Male,Germany,New,3,420.50,Books,2024-01-10
+1003,Emma Brown,22,Female,France,Returning,18,3890.20,Clothing,2021-08-21
+1004,David Wilson,45,Male,Switzerland,Returning,27,6150.00,Electronics,2020-05-12
+1005,Sophia Miller,31,Female,Italy,New,5,890.75,Home,2023-11-05
+1006,Liam Davis,26,Male,Germany,Returning,9,1750.40,Sports,2022-09-18
+1007,Olivia Garcia,39,Female,Spain,Returning,21,4525.10,Beauty,2021-04-09
+1008,Noah Martinez,24,Male,France,New,4,610.25,Books,2024-02-14
+1009,Isabella Rodriguez,30,Female,Switzerland,Returning,15,2985.60,Electronics,2022-01-30
+1010,James Anderson,51,Male,Italy,Returning,33,7840.90,Home,2019-12-11
+1011,Mia Thomas,27,Female,Germany,New,2,350.00,Beauty,2024-04-22
+1012,Ben White,36,Male,Spain,Returning,16,3310.45,Sports,2021-10-01
+1013,Charlotte Harris,29,Female,France,Returning,13,2875.30,Clothing,2022-06-17
+1014,Lucas Martin,41,Male,Switzerland,New,6,990.00,Home,2023-07-08
+1015,Amelia Thompson,23,Female,Germany,Returning,10,2145.80,Electronics,2022-11-25
+1016,Henry Moore,38,Male,Italy,Returning,19,4175.50,Sports,2021-03-29
+1017,Evelyn Taylor,33,Female,Spain,New,5,870.60,Beauty,2023-09-14
+1018,Daniel Jackson,47,Male,France,Returning,24,5635.90,Electronics,2020-08-02
+1019,Harper Lee,25,Female,Switzerland,New,3,540.40,Books,2024-05-01
+1020,Michael Walker,42,Male,Germany,Returning,28,6485.25,Home,2020-01-19

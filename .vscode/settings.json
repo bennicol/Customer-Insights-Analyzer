@@ -1,0 +1,5 @@
+{
+    "diffEditor.experimental.showEmptyDecorations": false,
+    "editor.inlayHints.enabled": "off",
+    "editor.inlineSuggest.enabled": false
+}
